@@ -1,0 +1,34 @@
+The frontend should use Vite and the React library.
+you should realize clear file structure
+do not put all functions in one file,
+like different components in different files.
+use localhost as server transiently
+
+The frontend contains two pages and can switch between them.
+
+Page 1: Find the movies you like
+The user can click the Upload button, which will transfer the data (including the file path and other information) to the backend.
+
+The file format must be JSON, and it should be decomposable 
+into two files with the same format as model_config.json and 
+train_policy.json, which will then be sent to the 
+backend’s train.train_policy.
+
+The File Import section and the Manual Input section each have 
+three states:
+
+Initial state – input is empty
+
+Active state – input is non-empty
+
+Invalid state – the other section’s input is non-empty
+
+These two sections cannot both be non-empty at the same time.
+
+Page 2: Train your model
+When the user clicks the Start Train button, the data must be transferred to the backend in JSON format. 
+
+
+
+
+

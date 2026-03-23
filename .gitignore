@@ -1,0 +1,38 @@
+# Python cache and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor settings
+.vscode/
+.idea/
+CLAUDE.md
+
+# Local virtual environments and dependencies
+film_introduction/
+.venv/
+venv/
+env/
+
+# Frontend local dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Datasets and generated training artifacts
+datasets/
+dataset_cleaned/
+train_dataset/
+test_dataset/
+models/
+outputs/
+
+# Local smoke-test and scratch directories
+_smoke_*/
+fit_smoke_*/
+
+# OS-specific clutter
+.DS_Store
+Thumbs.db

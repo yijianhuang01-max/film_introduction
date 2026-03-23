@@ -1,0 +1,29 @@
+{
+  "TabBar": ["Find the movies you like", "Train your model"],
+  "Pages": [
+    {
+      "pageTitle": "Find the movies you like",
+      "sections": {
+        "File Import": ["Input Box:path", "Static Text","Button: Clear"],
+        "Manual Input": ["Input Box: Movie ID", "Input Box: Timestamp", "Input Box: Rating","Input Box: film number", "Static Text"],
+        "Model Selection": ["Dropdown: Model", "Input Box: Parameters", "Dynamic Text: Models & Parameters"],
+        "Movie Quantity": ["Input Box: Quantity", "Static Text: Limits"],
+        "upload":["Button: upload"],
+        "Output 1": ["Array of elements (length = Quantity)", "Each element: Text(movie name+ID)", "Responsive grid/card layout"],
+        "Output 2": ["Dynamic Text: Status messages"]
+      }
+    },
+    {
+      "pageTitle": "Train your model",
+      "sections": {
+        "Model Selection": ["Dropdown: Model", "Input Box: Parameters", "Dynamic Text: Annotation"],
+        "training policy": ["Dropdown: policy", "Input Box: policy Parameters", "Dynamic Text: policy parameters example,a bunch of number,seperated by the comma.","Button: Clear"],
+        "Buttons": ["Start Training", "Stop Training"],
+        "Log": ["Dynamic Text: Training logs"]
+        
+      }
+    }
+  ]
+}
+
+

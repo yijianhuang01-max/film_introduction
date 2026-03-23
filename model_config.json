@@ -1,0 +1,66 @@
+{
+  "model_name": "MF",
+  "comment": "Recommendation model configuration",
+  "latent_dim": 50,
+  "latent_dim_comment": "int, range: [10, 200], dimension of latent factors for MF",
+
+  "RNN": {
+    "model_name": "RNN",
+    "comment": "Recurrent Neural Network model configuration",
+    "hidden_size": 128,
+    "hidden_size_comment": "int, range: [64, 512], size of hidden state",
+    "num_layers": 2,
+    "num_layers_comment": "int, range: [1, 4], number of RNN layers",
+    "embedding_dim": 64,
+    "embedding_dim_comment": "int, range: [32, 256], dimension of movie embeddings",
+    "dropout": 0.2,
+    "dropout_comment": "float, range: [0.0, 0.5], dropout rate",
+    "seq_length": 10,
+    "seq_length_comment": "int, range: [5, 100], number of previous interactions used as input"
+  },
+
+  "LSTM": {
+    "model_name": "LSTM",
+    "comment": "Long Short-Term Memory model configuration",
+    "hidden_size": 128,
+    "hidden_size_comment": "int, range: [64, 512], size of hidden state",
+    "num_layers": 2,
+    "num_layers_comment": "int, range: [1, 4], number of LSTM layers",
+    "embedding_dim": 64,
+    "embedding_dim_comment": "int, range: [32, 256], dimension of movie embeddings",
+    "dropout": 0.2,
+    "dropout_comment": "float, range: [0.0, 0.5], dropout rate",
+    "seq_length": 10,
+    "seq_length_comment": "int, range: [5, 100], number of previous interactions used as input"
+  },
+
+  "SASRec": {
+    "model_name": "SASRec",
+    "comment": "SASRec model configuration",
+    "embedding_dim": 128,
+    "embedding_dim_comment": "int, range: [64, 256], embedding dimension",
+    "num_heads": 4,
+    "num_heads_comment": "int, range: [2, 8], number of attention heads",
+    "num_layers": 2,
+    "num_layers_comment": "int, range: [1, 4], number of self-attention layers",
+    "dropout": 0.1,
+    "dropout_comment": "float, range: [0.0, 0.5], dropout rate",
+    "max_seq_length": 50,
+    "max_seq_length_comment": "int, range: [10, 200], maximum sequence length"
+  },
+
+  "BERT4Rec": {
+    "model_name": "BERT4Rec",
+    "comment": "BERT4Rec model configuration",
+    "embedding_dim": 128,
+    "embedding_dim_comment": "int, range: [64, 256], embedding dimension",
+    "num_heads": 4,
+    "num_heads_comment": "int, range: [2, 8], number of attention heads",
+    "num_layers": 2,
+    "num_layers_comment": "int, range: [1, 4], number of encoder layers",
+    "dropout": 0.1,
+    "dropout_comment": "float, range: [0.0, 0.5], dropout rate",
+    "max_seq_length": 50,
+    "max_seq_length_comment": "int, range: [10, 200], maximum sequence length"
+  }
+}
